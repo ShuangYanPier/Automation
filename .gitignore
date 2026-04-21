@@ -1,0 +1,8 @@
+#######################
+## ignore the pyc file 
+#######################
+*.pyc
+*__pycache__*
+# other generations
+.idea
+.idea/
